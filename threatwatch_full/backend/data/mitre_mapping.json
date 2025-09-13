@@ -1,0 +1,14 @@
+{
+  "phishing": {
+    "technique_id": "T1566",
+    "technique": "Phishing"
+  },
+  "c2": {
+    "technique_id": "T1071",
+    "technique": "Application Layer Protocol"
+  },
+  "credential": {
+    "technique_id": "T1003",
+    "technique": "Credential Dumping"
+  }
+}
